@@ -15,12 +15,6 @@ MY contribution for the project was developing The React Native mobile applicati
 - **Boundary Drawing on Map**  
   Officers can draw polygon boundaries to define the geographical extent of mangrove plantation or restoration zones.
 
-- **Drone Data Upload**  
-  The app allows uploading high-resolution drone imagery and registration documents as project evidence.
-
-- **Sensor Data Capture**  
-  Environmental measurements such as **pH, salinity, temperature, and humidity** can be uploaded along with geolocation, ensuring credible ecological assessment.
-
 - **Trigger MRV Analysis**  
   Users can submit field data and request automatic ML-based MRV processing.
 
